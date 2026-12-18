@@ -2,30 +2,21 @@ name: Build check
 
 on:
   pull_request:
-    paths-ignore:
-      - 'README.md'
-      - '.gitignore'
-      - '.vscode/**'
+    paths-ignore: ['README.md', '.gitignore', '.vscode/**']
   workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        theme: [f1, liquid]
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
-      - run: bun install --frozen-lockfile
-      - name: Build ${{ matrix.theme }}
+      - run: bunx @dotenvx/dotenvx@2.38.2 run -- bun install --frozen-lockfile
         env:
-          SITE_THEME: ${{ matrix.theme }}
-        run: bun run build:${{ matrix.theme }}
-      - name: Verify output
-        run: |
-          test -f dist/${{ matrix.theme }}/index.html
-          echo "Built ${{ matrix.theme }} successfully"
-          ls -lh dist/${{ matrix.theme }}/
+          DOTENV_PRIVATE_KEY: ${{ secrets.DOTENV_PRIVATE_KEY }}
+      - run: bun run test
+      # The build generates the route tree that the type check reads.
+      - run: bun run build
+      - run: bun run typecheck
