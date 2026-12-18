@@ -1,6 +1,73 @@
 <!doctype html>
 <html lang="ja">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>404 | h-takahara.com</title>
-<body style="display:grid;place-content:center;min-height:100dvh;margin:0;font:16px/1.7 sans-serif;text-align:center">
-<p>ページが見つかりません。<br>Page not found.</p><p><a href="/" style="color:rgb(218 0 92)">h-takahara.com</a></p>
+<style>
+  :root {
+    --ink: #16181d; --sub: #6a7180; --line: #e3e5ea; --edge: #cdd1d9;
+    --sheet: #fff; --canvas: #f3f4f6; --accent: rgb(218 0 92);
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  }
+  * { margin: 0; box-sizing: border-box; }
+  body {
+    display: grid;
+    place-content: center;
+    min-height: 100dvh;
+    padding: 24px;
+    background: var(--canvas);
+    color: var(--ink);
+    font: 400 16px/1.7 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .sheet {
+    width: min(34rem, 100%);
+    padding: 48px 48px 40px;
+    border-radius: 16px;
+    background: var(--sheet);
+  }
+  /* The number is the whole picture: there is nothing else on this page to read. */
+  .code {
+    display: block;
+    font-size: clamp(72px, 18vw, 112px);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: var(--accent);
+  }
+  .rule { height: 1px; margin: 28px 0 24px; background: var(--line); }
+  .lines { display: grid; gap: 4px; }
+  .lines p + p { color: var(--sub); font-size: 14px; }
+  .home {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 36px;
+    padding: 0 16px;
+    margin-top: 28px;
+    border: 1px solid var(--edge);
+    border-radius: 6px;
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color 120ms;
+  }
+  .home:hover { border-color: var(--ink); }
+  .home svg { flex: none; }
+  .site { margin-top: 32px; color: var(--sub); font-size: 13px; letter-spacing: 0.02em; }
+  @media (max-width: 480px) { .sheet { padding: 32px 24px 28px; } }
+</style>
+<main class="sheet">
+  <h1><span class="code">404</span></h1>
+  <div class="rule"></div>
+  <div class="lines">
+    <p>そのページはありません。</p>
+    <p>This page does not exist.</p>
+  </div>
+  <a class="home" href="/">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    トップへ戻る
+  </a>
+  <p class="site">h-takahara.com</p>
+</main>
