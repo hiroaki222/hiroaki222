@@ -48,7 +48,7 @@ a { color: var(--blue); }
 .character { position: relative; display: block; }
 .character img { display: block; image-rendering: pixelated; zoom: 2; transition: translate 0.15s; }
 .character:hover img { translate: 0 -2px; }
-.character .line { position: absolute; bottom: calc(100% + 2px); left: 50%; padding: 1px 9px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font-size: 12px; font-weight: 600; white-space: nowrap; translate: -50%; pointer-events: none; animation: say 1.4s forwards; }
+.character .line { position: absolute; bottom: calc(100% + 2px); left: 50%; padding: 1px 9px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font-size: 12px; font-weight: 600; width: max-content; max-width: 15rem; translate: -50%; pointer-events: none; animation: say 1.4s forwards; text-align: center; }
 @keyframes say { 0% { opacity: 0; } 12%, 75% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes hop { 30% { transform: translateY(-9px) scale(0.97, 1.04); } 62% { transform: translateY(0) scale(1.05, 0.93); } }
 @keyframes open { from { opacity: 0; scale: 0.985; } }
