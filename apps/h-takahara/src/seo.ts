@@ -34,7 +34,8 @@ export function seoHead(lang: Lang) {
       { name: 'robots', content: 'index, follow, max-image-preview:large' },
       { name: 'twitter:card', content: 'summary_large_image' },
       ...Object.entries({
-        'og:type': 'profile', 'og:site_name': 'h-takahara.com', 'og:url': url, 'og:title': title, 'og:description': description, 'og:image': OG_IMAGE,
+        'og:type': 'profile', 'og:site_name': 'h-takahara.com', 'og:url': url, 'og:title': title, 'og:description': description,
+        'og:image': OG_IMAGE, 'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': title,
         'og:locale': lang === 'ja' ? 'ja_JP' : 'en_US', 'profile:first_name': nameEnFirst, 'profile:last_name': nameEnLast,
       }).map(([property, content]) => ({ property, content })),
     ],
