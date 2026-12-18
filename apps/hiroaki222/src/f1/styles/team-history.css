@@ -1,0 +1,159 @@
+@scope (.career-section) {
+  :scope {
+    background: var(--f1-dark);
+    padding: 48px 48px 0;
+  }
+  @media (max-width: 720px) {
+    :scope { padding: 40px 8px 0; }
+  }
+  .career-inner { max-width: var(--container); margin: 0 auto; }
+  .teams {
+    display: grid;
+    grid-template-columns: minmax(120px, max-content) 60px 1fr auto;
+    background: var(--f1-dark-2);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .team-row {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    gap: 20px;
+    align-items: center;
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .team-row:last-child { border-bottom: none; }
+  @media (max-width: 640px) {
+    .teams { grid-template-columns: 1fr; }
+    .team-row {
+      grid-template-columns: auto 1fr auto;
+      grid-template-areas:
+        'swatch yr apps'
+        'body body body';
+      row-gap: 12px;
+      column-gap: 14px;
+      padding: 14px 16px;
+    }
+    .yr { grid-area: yr; }
+    .swatch { grid-area: swatch; width: 36px; height: 36px; font-size: 11px; }
+    .swatch.long { font-size: 9px; }
+    .team-row > div:nth-child(3) { grid-area: body; }
+    .apps {
+      grid-area: apps;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .apps b { font-size: 18px; margin-bottom: 0; }
+  }
+  .yr {
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--f1-muted);
+    white-space: nowrap;
+  }
+  .swatch {
+    width: 44px; height: 44px;
+    background: var(--team-primary);
+    display: flex; align-items: center; justify-content: center;
+    color: white;
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+  }
+  .swatch.long { font-size: 10px; letter-spacing: 0.02em; }
+  .team-name {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+  }
+  .team-role {
+    color: var(--f1-muted);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 4px;
+    font-weight: 600;
+  }
+  .apps {
+    text-align: right;
+    color: var(--f1-muted);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  .apps b {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--f1-text);
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+  .former { color: var(--f1-muted); font-style: italic; font-size: 12px; }
+  .loans { margin-top: 28px; }
+  .loans-title {
+    margin: 0 0 12px;
+    font-family: var(--font-ui);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--f1-grey-3);
+  }
+  .loan-rows {
+    display: grid;
+    grid-template-columns: minmax(120px, max-content) 1fr auto;
+    background: var(--f1-dark-2);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .loan-row {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    gap: 20px;
+    align-items: center;
+    padding: 10px 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .loan-row:last-child { border-bottom: none; }
+  @media (max-width: 640px) {
+    .loan-row { grid-template-columns: 1fr auto; }
+    .loan-yr { grid-column: 1 / -1; }
+  }
+  .loan-yr {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--f1-muted);
+    white-space: nowrap;
+  }
+  .loan-name {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--f1-text);
+  }
+  .loan-tag {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--f1-grey-3);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 3px 8px;
+    white-space: nowrap;
+  }
+}

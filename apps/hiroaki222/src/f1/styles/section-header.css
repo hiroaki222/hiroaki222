@@ -1,0 +1,38 @@
+/* The red double bar of formula1.com. It is drawn from the left edge and turned around, so that the cut ends up on the right. */
+@scope (.sec-head) {
+  :scope { margin-bottom: 28px; }
+  .sep {
+    position: relative;
+    height: 24px;
+    margin-bottom: 24px;
+    transform: scale(-1, -1);
+  }
+  .sep::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--f1-red);
+    clip-path: polygon(24px 0, 40px 0, 16px 100%, 0 100%);
+  }
+  .sep::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      var(--f1-red) 0 11px,
+      transparent 11px 12.5px,
+      var(--f1-red) 12.5px 24px
+    );
+    clip-path: polygon(41px 0, 100% 0, 100% 100%, 17px 100%);
+  }
+  h2 {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 3.4vw, 38px);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0;
+    color: var(--f1-text);
+  }
+}

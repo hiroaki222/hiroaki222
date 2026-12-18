@@ -1,0 +1,35 @@
+@scope (.tabbar) {
+  :scope {
+    background: var(--f1-dark);
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: var(--sticky-head-h, 0px);
+    z-index: 20;
+  }
+  .tabbar-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 96px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 46px;
+  }
+  @media (max-width: 720px) {
+    .tabbar-inner { padding: 0 8px; }
+  }
+  nav { display: flex; gap: 24px; }
+  nav a {
+    color: var(--f1-muted);
+    font-family: var(--font-ui);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 13px 0;
+    border-bottom: 2px solid transparent;
+  }
+  nav a:hover { color: var(--f1-text); text-decoration: none; }
+  nav a.active {
+    color: white;
+    font-weight: 700;
+  }
+}

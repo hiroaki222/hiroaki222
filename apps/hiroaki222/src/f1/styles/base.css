@@ -1,0 +1,57 @@
+@layer reset {
+  *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+  h1, h2, h3 { font-size: inherit; font-weight: inherit; }
+  ul { list-style: none; }
+  b, strong { font-weight: bolder; }
+  img, svg { display: block; vertical-align: middle; }
+  img { max-width: 100%; height: auto; }
+  button { background: none; color: inherit; font: inherit; letter-spacing: inherit; }
+}
+
+:root {
+  --f1-red: #e10600;
+  --f1-dark: #15151e;
+  --f1-dark-2: #1f1f27;
+  --f1-grey-3: #949498;
+  --f1-text: #f0f0f4;
+  --f1-muted: #9a9aa1;
+  --team-primary: rgb(5, 49, 132);
+  --team-primary-light: #0d52cc;
+  --team-primary-dark: #021b4c;
+  --team-accent: #cedc00;
+  --link: #6db3e8;
+  --rule: rgba(255, 255, 255, 0.09);
+
+  --font-display: 'Dela Gothic One', 'Hiragino Sans', sans-serif;
+  --font-body: 'BIZ UDPGothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', sans-serif;
+  --font-ui: 'Oxanium', 'BIZ UDPGothic', sans-serif;
+  --font-mono: 'Kode Mono', monospace;
+
+  --container: 1800px;
+  /* Measured by useHeightVariable once the header is on screen. */
+  --utility-h: 43px;
+  --mainnav-h: 0px;
+  --race-strip-h: 0px;
+  --tabbar-h: 0px;
+  --sticky-head-h: calc(var(--mainnav-h) + var(--race-strip-h));
+}
+
+html, body { background: var(--f1-dark); color: var(--f1-text); }
+
+body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  /* Dela Gothic One has a single weight and blurs when the browser thickens it. */
+  font-synthesis: none;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+section[id] { scroll-margin-top: calc(var(--sticky-head-h) + var(--tabbar-h) + 16px); }
+
+.page-main { padding: 48px; }
+@media (min-width: 1024px) { .page-main { padding: 64px; } }
+@media (max-width: 720px) { .page-main { padding: 24px; } }

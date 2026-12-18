@@ -1,0 +1,26 @@
+{
+  "name": "@portfolio/h-takahara",
+  "private": true,
+  "type": "module",
+  "imports": { "#/*": "./src/*" },
+  "scripts": {
+    "dev": "vite dev --port 3101",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "dependencies": {
+    "@hiroaki222/design-system": "^7.9.0",
+    "@portfolio/profile": "workspace:*",
+    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-start": "^1.170.1",
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1"
+  }
+}
