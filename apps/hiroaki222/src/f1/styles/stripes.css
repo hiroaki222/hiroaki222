@@ -1,0 +1,60 @@
+/* Diagonal stripes cut into horizontal bands. Two patterns alternate from band to band, so the lines break at the same heights; a sparse third one runs through all bands. */
+.striped {
+  --stripes-a: repeating-linear-gradient(
+    130deg,
+    transparent 0 60px,
+    rgba(255, 255, 255, 0.07) 60px 108px,
+    transparent 108px 114px,
+    rgba(255, 255, 255, 0.07) 114px 162px,
+    transparent 162px 420px,
+    rgba(255, 255, 255, 0.07) 420px 444px,
+    transparent 444px 450px,
+    rgba(255, 255, 255, 0.07) 450px 474px,
+    transparent 474px 650px,
+    rgba(255, 255, 255, 0.07) 650px 698px,
+    transparent 698px 800px,
+    rgba(255, 255, 255, 0.07) 800px 812px,
+    transparent 812px 900px
+  );
+  --stripes-b: repeating-linear-gradient(
+    130deg,
+    transparent 0 230px,
+    rgba(255, 255, 255, 0.07) 230px 278px,
+    transparent 278px 284px,
+    rgba(255, 255, 255, 0.07) 284px 332px,
+    transparent 332px 520px,
+    rgba(255, 255, 255, 0.07) 520px 544px,
+    transparent 544px 560px,
+    rgba(255, 255, 255, 0.07) 560px 584px,
+    transparent 584px 720px,
+    rgba(255, 255, 255, 0.07) 720px 732px,
+    transparent 732px 840px,
+    rgba(255, 255, 255, 0.07) 840px 888px,
+    transparent 888px 900px
+  );
+  background-image: repeating-linear-gradient(
+    130deg,
+    transparent 0 350px,
+    rgba(255, 255, 255, 0.07) 350px 398px,
+    transparent 398px 405px,
+    rgba(255, 255, 255, 0.07) 405px 417px,
+    transparent 417px 900px
+  );
+}
+.striped::before,
+.striped::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--stripes-a);
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-repeat: no-repeat;
+  mask-size: 100% 30%, 100% 27%;
+  mask-position: 0 0%, 0 71.2%;
+}
+.striped::after {
+  background: var(--stripes-b);
+  mask-size: 100% 22%, 100% 21%;
+  mask-position: 0 38.5%, 0 100%;
+}
