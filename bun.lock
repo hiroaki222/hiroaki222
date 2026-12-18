@@ -15,7 +15,7 @@
     "apps/h-takahara": {
       "name": "@portfolio/h-takahara",
       "dependencies": {
-        "@hiroaki222/design-system": "^7.9.0",
+        "@hiroaki222/design-system": "^7.9.1",
         "@portfolio/profile": "workspace:*",
         "@tanstack/react-router": "^1.171.0",
         "@tanstack/react-start": "^1.170.1",
@@ -174,7 +174,7 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.13", "", {}, "sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg=="],
 
-    "@hiroaki222/design-system": ["@hiroaki222/design-system@7.9.0", "https://npm.pkg.github.com/download/@hiroaki222/design-system/7.9.0/18ef91b1b37e649177f708f309793e21d978a497", { "dependencies": { "@base-ui/react": "^1.9.0", "lucide-react": "^1.93.0" }, "peerDependencies": { "react": "^19.0.0", "react-dom": "^19.0.0" } }, "sha512-jGWTMA1FZqrVFeOjzHeojrjL4mJ7PXJa2yvBQA4O3s6PjDNaz2GdlHBJJCSKfxn8CidnmItiGQq8+wmymfe3Dw=="],
+    "@hiroaki222/design-system": ["@hiroaki222/design-system@7.9.1", "https://npm.pkg.github.com/download/@hiroaki222/design-system/7.9.1/c56d83b9c917b74ef857a6235032097a2b296084", { "dependencies": { "@base-ui/react": "^1.9.0", "lucide-react": "^1.93.0" }, "peerDependencies": { "react": "^19.0.0", "react-dom": "^19.0.0" } }, "sha512-dUV86fC1PXOIyJ0n8XMLcqYtA7J2CPTNAu9zIMZee40Z7G3nRnxrRBMBXne7gGUsE1eTBP3a28NTcbJQGL5LSQ=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
