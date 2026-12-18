@@ -1,0 +1,7 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "h-takahara",
+  "compatibility_date": "2026-12-01",
+  // Every page is prerendered, so there is no Worker script and requests stay free.
+  "assets": { "directory": "./dist/client", "not_found_handling": "404-page" }
+}
