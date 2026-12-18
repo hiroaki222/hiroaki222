@@ -19,26 +19,26 @@ rating:
   weakFoot: 1
   playstyles:
     - label: AI Workflow Architect
-      ja: チームの AI レビュー基盤 (CodeRabbit / Claude Code hooks) を設計・運用
-      en: Designs and operates the team's AI review infrastructure (CodeRabbit / Claude Code hooks)
+      ja: チームの AI レビュー環境 (CodeRabbit / Claude Code hooks) を作って運用
+      en: Set up and ran the team's AI review environment (CodeRabbit / Claude Code hooks)
     - label: Security-First
-      ja: 認可バグの自発的発見・体系的なセキュリティ強化を反復
-      en: Proactively uncovers authorization bugs; repeats systematic security hardening
+      ja: 頼まれなくても認可バグを探して直す
+      en: Looks for authorization bugs and fixes them without being asked
     - label: Geo Full-Stack
-      ja: PostGIS → タイルパイプライン → WebGL 描画まで地理空間の全層を所有
-      en: Owns the entire geospatial stack — PostGIS, tile pipelines, WebGL rendering
+      ja: 地図機能を PostGIS、タイル生成、WebGL 描画まで全部担当
+      en: Builds whole map features, from PostGIS and tile generation to WebGL rendering
     - label: Early Adopter
-      ja: 最新世代のフレームワークをリリース直後に実戦投入
-      en: Ships latest-generation frameworks in production right after release
+      ja: 新しいフレームワークをリリース直後から本番で使う
+      en: Uses new frameworks in production right after release
     - label: Solo Shipper
-      ja: 認証・DB・IaC・CI/CD まで単独で E2E 構築 (主要 repo 寄与 97 / 100 / 80%)
-      en: Builds products E2E solo — auth, DB, IaC, CI/CD (97 / 100 / 80% of commits in key repos)
+      ja: 認証、DB、IaC、CI/CD まで一人で作る (主要 repo のコミットの 97 / 100 / 80%)
+      en: Builds auth, DB, IaC and CI/CD alone (97 / 100 / 80% of commits in key repos)
   subStats:
     - key: INF
       items:
         - label: Serverless Architecture
           score: 90
-          why: CF (Workers/D1/R2/Durable Objects) + AWS (Lambda/Aurora Serverless v2) + GCP (Cloud Run) の 3 クラウド serverless 構成を単独で設計・実運用
+          why: CF (Workers/D1/R2/Durable Objects) + AWS (Lambda/Aurora Serverless v2) + GCP (Cloud Run) を使った serverless 構成を一人で設計して運用
           whyEn: Designed and operates serverless architectures across 3 clouds solo — CF (Workers/D1/R2/DO) + AWS (Lambda/Aurora Serverless v2) + GCP (Cloud Run)
         - label: IaC (SST / Wrangler)
           score: 88
@@ -50,11 +50,11 @@ rating:
           whyEn: Hand-built GHA pipelines mapping branches to 4 environments with path filtering; separate Vercel prod/preview flows
         - label: Cloud Security (OIDC / VPC)
           score: 86
-          why: OIDC deploy で静的キー排除、VPC endpoint で NAT 排除。組織スコープ認可バグの自発的発見・修正コミットが複数
+          why: OIDC deploy で静的キーをなくし、VPC endpoint で NAT を不要にした。組織単位の認可バグを自分で見つけて直したコミットが複数
           whyEn: OIDC deploys eliminating static keys, VPC endpoints eliminating NAT; multiple self-initiated org-scope authz fixes
         - label: Cost Optimization
           score: 84
-          why: 環境別の scale-to-0 / always-warm 使い分けなどコスト意識のある構成判断がコミットから読める
+          why: scale-to-0 と always-warm を環境ごとに使い分けて費用を抑えている
           whyEn: Cost-aware choices visible in commits, e.g. scale-to-0 vs always-warm per environment
         - label: Docker
           score: 82
@@ -64,11 +64,11 @@ rating:
       items:
         - label: React
           score: 90
-          why: React 19 を複数 repo で実運用 (RSC / server functions / hooks が一貫して idiomatic)。個人+勤務先で計 2,000 コミット超の主戦場
+          why: React 19 を複数 repo で実運用 (RSC / server functions / hooks が一貫して idiomatic)。個人+勤務先で計 2,000 コミット超
           whyEn: React 19 in production across repos with consistently idiomatic RSC / server functions / hooks; 2,000+ commits combined
         - label: Meta-frameworks
           score: 88
-          why: TanStack Start を 4 repo で実運用 + Next.js App Router 3 世代 (13/14/15) + React Router v7。リリース直後の実戦投入を反復
+          why: TanStack Start を 4 repo で実運用 + Next.js App Router 3 世代 (13/14/15) + React Router v7。どれもリリース直後から使っている
           whyEn: TanStack Start in 4 production repos + 3 generations of Next.js App Router + React Router v7, repeatedly adopted right after release
         - label: GIS / WebGL Rendering
           score: 87
@@ -90,7 +90,7 @@ rating:
       items:
         - label: Security Hardening
           score: 88
-          why: パストラバーサル allowlist・LIKE メタ文字エスケープ・CSP 適用などを横断的に一括対処。認可バグの自発的発見・修正も複数
+          why: パストラバーサル allowlist・LIKE メタ文字エスケープ・CSP をまとめて入れた。認可バグを自分で見つけて直した例も複数
           whyEn: Systematic sweeps — path-traversal allowlists, LIKE metacharacter escaping, CSP; multiple self-found authz fixes
         - label: Auth Systems
           score: 87
@@ -116,7 +116,7 @@ rating:
       items:
         - label: Migration Engineering
           score: 88
-          why: 計 59 migration。SQLite の ALTER TABLE 制約を理解したテーブル再作成パターン + PRAGMA 制御 + 理由コメント付きの質の高い運用
+          why: 計 59 migration。SQLite の ALTER TABLE 制約を理解したテーブル再作成パターン + PRAGMA 制御。理由もコメントに残している
           whyEn: 59 migrations total; table-rebuild patterns aware of SQLite's ALTER TABLE limits, PRAGMA control, reasons documented inline
         - label: Geospatial (PostGIS + GiST)
           score: 86
@@ -124,7 +124,7 @@ rating:
           whyEn: PostGIS geography types + GiST spatial indexes + generated-column workflows
         - label: SQLite / D1
           score: 85
-          why: D1 で 42 migration。エンジン制約への深い理解が migration 設計に表れる
+          why: D1 で 42 migration。SQLite の制約に合わせて migration を書いている
           whyEn: 42 migrations on D1; engine-constraint awareness shows in migration design
         - label: PostgreSQL
           score: 83
@@ -146,7 +146,7 @@ rating:
           whyEn: Conventional Commits everywhere; 160 PRs of branch/PR discipline even in solo repos
         - label: Org Conventions Authoring
           score: 88
-          why: org の .github repo (コミットの 96% が本人) で CONTRIBUTING・規約・テンプレート・release-drafter を入社初期からゼロから単独制定
+          why: org の .github repo (コミットの 96% が本人) で CONTRIBUTING・規約・テンプレート・release-drafter を参加直後から一人で整備
           whyEn: Authored the org's .github repo (96% of commits) — CONTRIBUTING, conventions, templates, release-drafter — solo from day one
         - label: Documentation (ADR / DESIGN)
           score: 80
@@ -162,13 +162,13 @@ rating:
           whyEn: CI exists in key repos but quality gates are thin; personal Python/ML repos have no CI at all
         - label: Automated Testing
           score: 70
-          why: 歴史的に手薄 (個人 repo はテスト 1 本以下が大半)。ただし最新の勤務先 repo はテスト 109 ファイルまで改善しており上昇傾向
+          why: 歴史的に手薄 (個人 repo はテスト 1 本以下が大半)。ただし最新の勤務先 repo はテスト 109 ファイルまで増えた
           whyEn: Historically thin (most personal repos have ≤1 test), but trending up — latest work repo has 109 test files
     - key: MLR
       items:
         - label: CV Pipelines (YOLO / Tracking)
           score: 82
-          why: YOLOv8 の検出 + トラッキング推論パイプラインと学習・評価スクリプトの両方を単独所有。track ID ごとの best-shot 選定、多段評価設計
+          why: YOLOv8 の検出 + トラッキング推論パイプラインと学習・評価スクリプトの両方を一人で担当。track ID ごとの best-shot 選定、多段評価設計
           whyEn: Sole owner of YOLOv8 detection + tracking inference plus training/eval scripts; per-track best-shot selection, multi-stage evaluation
         - label: Modern Tooling (uv / ruff)
           score: 82
@@ -180,14 +180,14 @@ rating:
           whyEn: Reproduced an aesthetic-assessment model (SRCC 0.917) + custom RL environment + Transformer implementation practice
         - label: CS Foundations
           score: 80
-          why: 簡易言語インタプリタ (トークナイザ/パーサ/スタックマシン) や DFS/BFS 木構造探索の実装で CS 基礎を裏付け
+          why: 簡易言語インタプリタ (トークナイザ/パーサ/スタックマシン) や DFS/BFS 木構造探索を実装
           whyEn: Backed by a small language interpreter (tokenizer/parser/stack machine) and DFS/BFS tree-search implementations
         - label: Research Reproduction
           score: 78
-          why: 論文再現実装を 2 日間で、uv/ruff + Conventional Commits を伴う高い完成度で仕上げた実績
+          why: 論文の再現実装を 2 日で仕上げた。uv/ruff と Conventional Commits も使用
           whyEn: Reproduced a paper implementation in 2 days at high polish, with uv/ruff and Conventional Commits
         - label: Experiment Management
           score: 58
-          why: wandb / mlflow 等の実験管理基盤が全 repo で皆無。明確な伸びしろ
+          why: wandb / mlflow 等の実験管理ツールはどの repo でも使っていない
           whyEn: No experiment tracking (wandb/mlflow etc.) in any repo — the clearest growth area
 ---

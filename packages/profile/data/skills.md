@@ -10,8 +10,8 @@
 # 70 台 = Proficient。将来の EAFC 風レートページでも同データを使う想定。
 assessment:
   date: 2026-07
-  method: AI agent analysis — 60+ repos, commit-level
-  methodJa: AI エージェント 4 体が全 GitHub repo (private 含む) の実コミットを分析した評価
+  method: Scored by four AI agents that read the commits in 60+ repositories
+  methodJa: AI エージェント 4 体が、全 GitHub リポジトリ (private 含む) のコミットを読んで付けたスコア
   overall: 83
   axes:
     - key: INF
@@ -45,26 +45,22 @@ assessment:
       note: PyTorch + owned CV detection/tracking pipeline; experiment tracking infra still thin
       noteJa: PyTorch + CV 検出/追跡パイプラインを所有。実験管理基盤は未整備
 skills:
-  - label: Languages
-    items: [TypeScript (JavaScript), Python, SQL, tex, Bash, C/C++]
-  - label: Frontend
-    items: [React, TanStack Start, React Router, Next.js, Astro, Tailwind CSS, shadcn/ui, Radix UI, PWA / Web Push, i18n (next-intl)]
-  - label: Geospatial
-    items: [PostGIS, MapLibre GL, deck.gl, PMTiles, tippecanoe]
-  - label: Backend
-    items: [Hono, FastAPI, Drizzle ORM, Prisma, Better Auth, Valibot, Zod, OpenAPI typegen]
-  - label: Cloud / Edge
-    items: [Cloudflare Workers, D1, R2, Durable Objects, AWS Lambda, Aurora Serverless v2, ElastiCache, GCP Cloud Run, SST, Vercel]
-  - label: Data
-    items: [PostgreSQL, SQLite / D1, Redis, Supabase]
-  - label: ML / CV / Research
-    items: [PyTorch, Ultralytics YOLO, OpenCV, CLIP, RAG / LangChain, uv, ruff]
-  - label: Testing / Quality
-    items: [Vitest, Testing Library, k6, Grafana / InfluxDB, Eslint, Biome, oxlint]
-  - label: AI Engineering
-    items: [Claude Code (custom skills / hooks), Codex CLI, CodeRabbit, MCP, AI code-review workflow design]
-  - label: DevOps
-    items: [GitHub Actions, Docker, Bun, moonrepo, dotenvx, Conventional Commits]
-  - label: Environment
-    items: [Linux, Neovim, zellij]
+  - label: 言語
+    labelEn: Languages
+    items: [TypeScript, Python, SQL, Bash, C/C++]
+  - label: フロントエンド
+    labelEn: Frontend
+    items: [React, TanStack Start, React Router, Next.js, Tailwind CSS]
+  - label: バックエンド
+    labelEn: Backend
+    items: [Hono, FastAPI, Drizzle ORM, Prisma, Better Auth]
+  - label: クラウド
+    labelEn: Cloud
+    items: [Cloudflare Workers, AWS Lambda, Aurora Serverless v2, GCP Cloud Run, SST]
+  - label: データ
+    labelEn: Data
+    items: [PostgreSQL, PostGIS, SQLite / D1, Redis]
+  - label: 品質・運用
+    labelEn: Quality and operations
+    items: [GitHub Actions, Docker, Vitest, k6]
 ---

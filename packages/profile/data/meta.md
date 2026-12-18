@@ -7,7 +7,8 @@ nameEnFirst: Hiroaki
 nameEnLast: Takahara
 role: Engineer & AI Researcher · MSc Student at JAIST
 # 検索結果に出る説明文 (meta description / JSON-LD)。実名と専門が 1 文で分かる形にする。
-seoDescription: 高原 大明 (Hiroaki Takahara) のポートフォリオ。北陸先端科学技術大学院大学 (JAIST) 先端科学技術研究科でパーソナライズド画像美的評価を研究しながら、Web アプリからインフラまで手を動かすエンジニアです。
+seoDescription: "高原 大明 (Hiroaki Takahara) のポートフォリオ。フリーランスのソフトウェアエンジニアとして Web アプリを開発し、北陸先端科学技術大学院大学 (JAIST) の修士課程でパーソナライズド画像美的評価を研究しています。"
+seoDescriptionEn: "Portfolio of Hiroaki Takahara (高原 大明), a freelance software engineer who builds web applications and a master's student at JAIST researching personalized image aesthetic assessment."
 # 同じ人物のサイトを 2 ドメインで運用しているため、JSON-LD の sameAs で相互に紐づける。
 sites:
   - https://h-takahara.com
@@ -51,7 +52,7 @@ contact:
   web: https://h-takahara.com
   webLabel: h-takahara.com
   # スパム対策: フルのアドレスを repo にも HTML にも書かず user/domain 分割で
-  # 持ち、client-side JS で組み立てる (InfoFooter 参照)。repo は public なので
+  # 持ち、client-side JS で組み立てる (EmailButton 参照)。repo は public なので
   # ここに user@domain 形式で書かないこと。
   emailUser: me
   emailDomain: h-takahara.com

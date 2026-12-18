@@ -20,14 +20,22 @@ work:
     yearsEn: Jun 2025 – Sep 2026
     institution: 株式会社Dioptra
     institutionEn: Dioptra Inc.
-    program: ソフトウェアエンジニア
-    programEn: Software Engineer
-    note: 技術選定・アーキテクチャ設計から実装・運用まで一貫して担当。組織横断の開発規約・CI/CD・AI コードレビュー基盤の整備。
-    noteEn: End-to-end from technology selection and architecture design to implementation and operations. Org-wide engineering standards, CI/CD, and AI code-review infrastructure.
+    program: ソフトウェアエンジニア (アルバイト)
+    programEn: Software Engineer (part-time)
+    note: 技術選定、実装、運用のほか、コードレビューやチームマネジメントも担当
+    noteEn: Technology selection, implementation and operations, plus code review and team management
     swatch: DIO
     swatchColor: rgb(107, 104, 58)
     todo: false
     former: true
+# One line that stands for the whole list below where space is short.
+internshipDigest:
+  years: 2023.01 – 2026.02
+  yearsEn: Jan 2023 – Feb 2026
+  institution: インターン
+  institutionEn: Internships
+  program: GMOインターネットグループ、KDDIアジャイル開発センター、BIPROGY など 6 社・自治体
+  programEn: Six placements at companies and a local government, including GMO Internet Group, KDDI Agile Development Center and BIPROGY
 internships:
   - years: 2026.02 – 2026.02
     yearsEn: Feb 2026 – Feb 2026
