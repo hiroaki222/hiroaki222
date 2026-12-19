@@ -7,9 +7,6 @@ type Copy = {
   contact: string
   contactLine: string
   contactMe: string
-  copied: string
-  copyFailed: string
-  email: string
   kinds: Record<ProjectKind, string>
   otherLanguage: string
   playgroundLabel: string
@@ -17,6 +14,7 @@ type Copy = {
   paper: Record<'name' | 'venue' | 'authorship' | 'period' | 'detail' | 'open', string>
   career: string
   education: string
+  showEmail: string
   showLess: (count: number) => string
   showMore: (count: number) => string
   joinClauses: (clauses: string[]) => string
@@ -30,9 +28,6 @@ const ja: Copy = {
   contact: '連絡先',
   contactLine: '業務委託のご依頼や採用のご連絡はこちらのメールにお願いします。',
   contactMe: '連絡する',
-  copied: 'コピーしました',
-  copyFailed: 'コピーできませんでした',
-  email: 'メールアドレス',
   kinds: { client: '業務', research: '研究', internship: 'インターン', oss: 'OSS', personal: '個人' },
   otherLanguage: 'English',
   playgroundLabel: '~/playground (hiroaki222.com を新しいタブで開く)',
@@ -40,6 +35,7 @@ const ja: Copy = {
   paper: { name: '題目', venue: '発表先', authorship: '著者', period: '発表', detail: '研究の詳細', open: '論文' },
   career: '実務経験',
   education: '学歴',
+  showEmail: 'メールアドレスを表示',
   showLess: (count) => `${count} 件だけ表示`,
   showMore: (count) => `ほか ${count} 件を表示`,
   joinClauses: (clauses) => clauses.join('。'),
@@ -53,9 +49,6 @@ const en: Copy = {
   contact: 'Contact',
   contactLine: 'For contract work or hiring, please email me.',
   contactMe: 'Contact',
-  copied: 'Copied',
-  copyFailed: 'Could not copy',
-  email: 'Email address',
   kinds: { client: 'Client work', research: 'Research', internship: 'Internship', oss: 'OSS', personal: 'Personal' },
   otherLanguage: '日本語',
   playgroundLabel: '~/playground (opens hiroaki222.com in a new tab)',
@@ -63,6 +56,7 @@ const en: Copy = {
   paper: { name: 'Title', venue: 'Venue', authorship: 'Authorship', period: 'Published', detail: 'Publication details', open: 'Paper' },
   career: 'Work experience',
   education: 'Education',
+  showEmail: 'Show email address',
   showLess: (count) => `Show only ${count}`,
   showMore: (count) => `Show ${count} more`,
   joinClauses: (clauses) => clauses.join('. '),

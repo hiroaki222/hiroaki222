@@ -1,6 +1,6 @@
 import { Button, Facts, Section } from '@hiroaki222/design-system'
 import { CodeXml, FlaskConical } from 'lucide-react'
-import { EmailButton } from './EmailButton'
+import { EmailLink } from './EmailLink'
 import { ExternalButton } from './ExternalButton'
 import { useContent } from './LangContext'
 
@@ -61,7 +61,7 @@ export function Contact() {
   const { copy } = useContent()
   return (
     <div id="contact">
-      <Section title={copy.contact}><div className="inset contact"><p>{copy.contactLine}</p><EmailButton /></div></Section>
+      <Section title={copy.contact}><div className="inset contact"><p>{copy.contactLine}</p><EmailLink /></div></Section>
     </div>
   )
 }
