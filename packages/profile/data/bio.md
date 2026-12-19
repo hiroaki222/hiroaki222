@@ -17,9 +17,11 @@ bioEn:
 bioShort:
   - *now
   - *origin
+  - "明日サボるために、今日全力で構造化・自動化しています。"
 bioShortEn:
   - *nowEn
   - *originEn
+  - "I work hard on structure and automation today so that I can slack off tomorrow."
 hobbies:
   - id: dj
     name: DJ
