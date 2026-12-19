@@ -1,7 +1,7 @@
 ---
 # What a visitor of h-takahara.com reads first.
-summary: "Web・ソフトウェアエンジニアとして働きながら大学院で研究をしています。"
-summaryEn: "I'm a web and software engineer, and a graduate student doing research."
+summary: "ソフトウェアエンジニアとして働きながら、大学院で研究をしています。"
+summaryEn: "I'm a software engineer and a graduate student doing research."
 activities:
   - kind: development
     text: "Web アプリの画面からインフラまでを開発し、公開後の運用も担当しています。"
